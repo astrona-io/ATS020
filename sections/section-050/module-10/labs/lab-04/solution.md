@@ -15,7 +15,7 @@ kubectl -n starfleet get deployment beacon -o yaml
 Change the field responsible for this failure:
 
 ```sh
-kubectl -n starfleet set image deployment/beacon beacon=ghcr.io/stefanprodan/podinfo:6.17.0
+kubectl -n starfleet set image deployment/beacon beacon=ghcr.io/stefanprodan/podinfo:7.0.0
 ```
 
 ## Verify the result

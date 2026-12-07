@@ -11,7 +11,7 @@ kubectl -n starfleet get deployment beacon -o yaml
 ## Make the repair
 
 ```sh
-kubectl -n starfleet patch deployment beacon --type=merge -p '{"spec":{"template":{"spec":{"containers":[{"name":"beacon","image":"ghcr.io/stefanprodan/podinfo:6.17.0","ports":[{"name":"http","containerPort":9898}],"resources":{"requests":{"cpu":"10m","memory":"32Mi"},"limits":{"memory":"128Mi"}}}]}}}}'
+kubectl -n starfleet patch deployment beacon --type=merge -p '{"spec":{"template":{"spec":{"containers":[{"name":"beacon","image":"ghcr.io/stefanprodan/podinfo:7.0.0","ports":[{"name":"http","containerPort":9898}],"resources":{"requests":{"cpu":"10m","memory":"32Mi"},"limits":{"memory":"128Mi"}}}]}}}}'
 ```
 
 ## Verify the result
