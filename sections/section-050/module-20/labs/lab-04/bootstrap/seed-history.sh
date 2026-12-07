@@ -112,8 +112,8 @@ wait_for_sync() {
   return 1
 }
 
-GOOD="6.17.0"
-BAD="6.17.0-missing"
+GOOD="7.0.0"
+BAD="7.0.0-missing"
 
 # prometheus_has <PromQL>: true when the instant query returns a series.
 prometheus_has() {
@@ -151,4 +151,4 @@ step() {
   wait_for_scrape "$SYNCS" "$6"
 }
 
-step "Start scout 6.17.0"                      45 "$GOOD" "Welcome aboard" 1 Healthy
+step "Start scout 7.0.0"                      45 "$GOOD" "Welcome aboard" 1 Healthy

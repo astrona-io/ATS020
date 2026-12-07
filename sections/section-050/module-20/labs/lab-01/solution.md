@@ -5,7 +5,7 @@
 Use the API error to locate the failing component.
 
 ```sh
-kubectl -n starfleet create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:6.17.0
+kubectl -n starfleet create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:7.0.0
 ```
 
 ```sh
@@ -42,7 +42,7 @@ kubectl apply -f service-starfleet-policy.yaml
 A successful create and a new server log entry prove admission works:
 
 ```sh
-kubectl -n starfleet create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:6.17.0
+kubectl -n starfleet create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:7.0.0
 kubectl -n webhook-system logs deploy/starfleet-policy --tail=10
 kubectl -n starfleet delete deployment lab-check
 ```

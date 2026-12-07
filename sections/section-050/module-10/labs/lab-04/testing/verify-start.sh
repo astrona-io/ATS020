@@ -2,7 +2,7 @@
 set -euo pipefail
 lab_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 fail() { echo "FAIL: starting state: $*" >&2; exit 1; }
-kubectl -n starfleet get deployment beacon -o json | jq -e '.spec.template.spec.containers[0].image == "ghcr.io/stefanprodan/podinfo:v6.17.0"' >/dev/null || fail 'missing image fault'
+kubectl -n starfleet get deployment beacon -o json | jq -e '.spec.template.spec.containers[0].image == "ghcr.io/stefanprodan/podinfo:v7.0.0"' >/dev/null || fail 'missing image fault'
 # Nothing is solved at the start: every grader must fail on the untouched lab
 # with an explicit grading failure. Retry delays are skipped, because this
 # check only needs the failure.

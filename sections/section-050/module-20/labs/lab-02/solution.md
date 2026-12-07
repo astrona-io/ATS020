@@ -5,7 +5,7 @@
 Use the API error to locate the failing component.
 
 ```sh
-kubectl -n outpost create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:6.17.0
+kubectl -n outpost create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:7.0.0
 ```
 
 ```sh
@@ -37,7 +37,7 @@ kubectl -n webhook-system rollout status deployment/outpost-policy --timeout=180
 A successful create and a new server log entry prove admission works:
 
 ```sh
-kubectl -n outpost create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:6.17.0
+kubectl -n outpost create deployment lab-check --image=ghcr.io/stefanprodan/podinfo:7.0.0
 kubectl -n webhook-system logs deploy/outpost-policy --tail=10
 kubectl -n outpost delete deployment lab-check
 ```
